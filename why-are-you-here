@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>WHY ARE YOU HERE?</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#2196F3;
+    color:white;
+    text-align:center;
+}
+
+.container{
+    margin-top:120px;
+}
+
+button{
+    padding:15px 35px;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    margin:10px;
+}
+
+#question{
+    display:none;
+}
+
+#video1,#video2{
+    display:none;
+    margin-top:20px;
+}
+
+video{
+    width:90%;
+    max-width:600px;
+    border-radius:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div id="start">
+<h1>WHY ARE YOU HERE?</h1>
+
+<button onclick="showQuestion()">CLICK HERE</button>
+</div>
+
+<div id="question">
+<h1>MIS MO?</h1>
+
+<button onclick="yes()">OO</button>
+
+<button onclick="no()">HINDI</button>
+</div>
+
+<div id="video1">
+<h2>❤️ Salamat sa pag-OO ❤️</h2>
+
+<video controls autoplay>
+<source src="tiktokio.com1784034803_XPbOyUC4jNChvVd7dQEb.mp4" type="video/mp4">
+</video>
+
+</div>
+
+<div id="video2">
+<h2>💔 HINDI ang pinili mo 💔</h2>
+
+<video controls autoplay>
+<source src="tiktokio.com1784035021_mvM8ZYWepV9S9ijAeM8w.mp4" type="video/mp4">
+</video>
+
+</div>
+
+</div>
+
+<script>
+
+function showQuestion(){
+document.getElementById("start").style.display="none";
+document.getElementById("question").style.display="block";
+}
+
+function yes(){
+document.getElementById("question").style.display="none";
+document.getElementById("video1").style.display="block";
+}
+
+function no(){
+document.getElementById("question").style.display="none";
+document.getElementById("video2").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
